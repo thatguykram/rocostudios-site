@@ -1,0 +1,91 @@
+@font-face { font-family: Lato; font-weight: 400; font-display: swap; src: url(fonts/lato-regular.woff2) format("woff2"); }
+@font-face { font-family: Lato; font-weight: 700; font-display: swap; src: url(fonts/lato-bold.woff2) format("woff2"); }
+@font-face { font-family: Lato; font-weight: 900; font-display: swap; src: url(fonts/lato-black.woff2) format("woff2"); }
+
+:root {
+  --ink: #0a2b34;
+  --terracotta: #c66637;
+  --ear: #984a2d;
+  --cream: #fdf2dc;
+  --paper: #fffaf0;
+  --rule: #e6d6b8;
+  --muted: #3f5960;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font: 17px/1.55 Lato, system-ui, sans-serif;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--ear); text-underline-offset: 2px; }
+a:hover { color: var(--ink); }
+a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 2px; }
+h1, h2, h3 { line-height: 1.15; margin: 0 0 .5em; }
+h1 { font-weight: 900; font-size: clamp(2rem, 5vw, 3.4rem); max-width: 26ch; text-wrap: balance; }
+h2 { font-weight: 900; font-size: clamp(1.6rem, 3.2vw, 2.2rem); }
+h3 { font-weight: 700; font-size: 1.35rem; }
+p { margin: 0 0 1em; max-width: 68ch; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.small { font-size: .9rem; color: var(--muted); }
+
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: var(--cream); padding: 8px 12px; z-index: 10; }
+.skip:focus { left: 8px; }
+
+.top { border-bottom: 1px solid var(--rule); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.word { font-weight: 900; font-size: 1.35rem; letter-spacing: .02em; color: var(--ink); }
+.word b { color: var(--terracotta); font-weight: 900; }
+nav { display: flex; gap: 20px; flex-wrap: wrap; }
+nav a { font-weight: 700; text-decoration: none; color: var(--ink); }
+nav a:hover { color: var(--ear); text-decoration: underline; }
+
+.hero { padding: 64px 0 48px; }
+.hero p { font-size: 1.2rem; max-width: 56ch; }
+
+section { padding: 48px 0; }
+section + section { border-top: 1px solid var(--rule); }
+.intro { font-size: 1.1rem; margin-bottom: 32px; }
+
+.kit { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px; align-items: center; margin-bottom: 48px; }
+.kit:last-child { margin-bottom: 0; }
+.kit picture img { border-radius: 8px; border: 1px solid var(--rule); }
+.kit:nth-of-type(even) picture { order: 2; }
+
+.button {
+  display: inline-block; background: var(--ink); color: var(--cream); font-weight: 700;
+  padding: 11px 18px; border-radius: 8px; text-decoration: none;
+}
+.button:hover { background: var(--ear); color: var(--cream); }
+.buy { margin: 20px 0 10px; }
+
+.pack { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px; align-items: start; margin-bottom: 48px; }
+.pack:last-child { margin-bottom: 0; }
+.icons { list-style: none; margin: 0; padding: 16px; display: grid; gap: 6px; background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; justify-content: center; }
+.icons img { width: 100%; max-width: 64px; height: auto; margin: 0 auto; }
+.icons.farming { grid-template-columns: repeat(8, minmax(0, 64px)); }
+.icons.halloween { grid-template-columns: repeat(9, minmax(0, 64px)); }
+
+.samples { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.samples a { font-weight: 700; }
+
+.email { font-size: 1.4rem; font-weight: 700; }
+
+footer { border-top: 1px solid var(--rule); padding: 28px 0 40px; font-size: .95rem; color: var(--muted); }
+footer p { margin: 0 0 .4em; }
+
+@media (max-width: 860px) {
+  .kit, .pack { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .kit:nth-of-type(even) picture { order: 0; }
+  .icons.farming { grid-template-columns: repeat(4, minmax(0, 64px)); }
+  .icons.halloween { grid-template-columns: repeat(6, minmax(0, 64px)); }
+}
+@media (max-width: 420px) {
+  body { font-size: 16px; }
+  .hero { padding: 40px 0 32px; }
+  .icons { gap: 4px; padding: 12px; }
+}

@@ -1,0 +1,210 @@
+{
+ "farm": [
+  [
+   "carrot_seed",
+   "Carrot Seed Packet"
+  ],
+  [
+   "carrot_sprout",
+   "Carrot Sprout"
+  ],
+  [
+   "carrot_growing",
+   "Carrot Seedling"
+  ],
+  [
+   "carrot_ripe",
+   "Ripe Carrot"
+  ],
+  [
+   "wheat_seed",
+   "Wheat Seed Packet"
+  ],
+  [
+   "wheat_sprout",
+   "Wheat Sprout"
+  ],
+  [
+   "wheat_growing",
+   "Wheat Seedling"
+  ],
+  [
+   "wheat_ripe",
+   "Ripe Wheat"
+  ],
+  [
+   "tomato_seed",
+   "Tomato Seed Packet"
+  ],
+  [
+   "tomato_sprout",
+   "Tomato Sprout"
+  ],
+  [
+   "tomato_growing",
+   "Tomato Seedling"
+  ],
+  [
+   "tomato_ripe",
+   "Ripe Tomato"
+  ],
+  [
+   "pumpkin_seed",
+   "Pumpkin Seed Packet"
+  ],
+  [
+   "pumpkin_sprout",
+   "Pumpkin Sprout"
+  ],
+  [
+   "pumpkin_growing",
+   "Pumpkin Seedling"
+  ],
+  [
+   "pumpkin_ripe",
+   "Ripe Pumpkin"
+  ],
+  [
+   "corn_seed",
+   "Corn Seed Packet"
+  ],
+  [
+   "corn_sprout",
+   "Corn Sprout"
+  ],
+  [
+   "corn_growing",
+   "Corn Seedling"
+  ],
+  [
+   "corn_ripe",
+   "Ripe Corn"
+  ],
+  [
+   "strawberry_seed",
+   "Strawberry Seed Packet"
+  ],
+  [
+   "strawberry_sprout",
+   "Strawberry Sprout"
+  ],
+  [
+   "strawberry_growing",
+   "Strawberry Seedling"
+  ],
+  [
+   "strawberry_ripe",
+   "Ripe Strawberry"
+  ]
+ ],
+ "hw": [
+  [
+   "pumpkin_whole",
+   "Harvest Pumpkin"
+  ],
+  [
+   "pumpkin_lantern",
+   "Crescent Pumpkin Lantern"
+  ],
+  [
+   "pumpkin_slice",
+   "Pumpkin Wedge"
+  ],
+  [
+   "candle_stump",
+   "Wax Candle Stump"
+  ],
+  [
+   "candle_skull",
+   "Skull Candle"
+  ],
+  [
+   "lantern_copper",
+   "Copper Window Lantern"
+  ],
+  [
+   "hat_witch",
+   "Crooked Witch Hat"
+  ],
+  [
+   "broom_stout",
+   "Stout Hearth Broom"
+  ],
+  [
+   "cauldron_green",
+   "Green Brew Cauldron"
+  ],
+  [
+   "vial_mist",
+   "Moon Mist Vial"
+  ],
+  [
+   "herb_bundle",
+   "Autumn Herb Bundle"
+  ],
+  [
+   "spell_book",
+   "Moon-Clasp Book"
+  ],
+  [
+   "skull_plain",
+   "Cartoon Skull"
+  ],
+  [
+   "bone_single",
+   "Old Bone"
+  ],
+  [
+   "tombstone_moon",
+   "Crescent Gravestone"
+  ],
+  [
+   "coffin_closed",
+   "Closed Wooden Coffin"
+  ],
+  [
+   "shovel_stout",
+   "Graveyard Spade"
+  ],
+  [
+   "bat_rest",
+   "Night Bat"
+  ],
+  [
+   "owl_perched",
+   "Autumn Owl"
+  ],
+  [
+   "spider_round",
+   "Garden Spider"
+  ],
+  [
+   "cat_sitting",
+   "Black Cat"
+  ],
+  [
+   "mushroom_purple",
+   "Purple Garden Mushroom"
+  ],
+  [
+   "candy_wrapped",
+   "Wrapped Orange Sweet"
+  ],
+  [
+   "apple_caramel",
+   "Caramel Apple"
+  ],
+  [
+   "biscuit_bat",
+   "Bat Biscuit"
+  ],
+  [
+   "treat_bowl",
+   "Treat Bowl"
+  ],
+  [
+   "leaf_copper",
+   "Copper Autumn Leaf"
+  ]
+ ]
+}

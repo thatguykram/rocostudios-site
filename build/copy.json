@@ -1,0 +1,92 @@
+{
+ "tagline": "Game props that work the moment you drop them in",
+ "site_title": "Roco Studios | Working 3D prop kits and game icons",
+ "meta_description": "We make working 3D prop kits with behaviour, sounds and colliders, plus cartoon icon packs. Try free samples and our store demo on itch.io.",
+ "hero_intro": "Our 3D prop kits arrive with behaviour, sounds and colliders set up, so you skip wiring tills, fridges and switches yourself. We also make cartoon inventory icon packs for farming and seasonal games, with Godot, Unity and RPG Maker files included.",
+ "kits_heading": "Working 3D prop kits",
+ "kits_intro": "Every prop arrives as a Godot 4 scene with its behaviour, sounds and collider set up, plus FBX and GLB for any engine.",
+ "icons_heading": "Cartoon inventory icon packs",
+ "icons_intro": "Both packs give you cartoon-painted, transparent PNGs at 256, 64 and 32 px alongside an atlas sheet with a JSON index. Each also includes a Godot 4 demo with an inventory grid, RPG Maker MV/MZ icon sheets and a Unity sprite package.",
+ "samples_heading": "Free samples",
+ "samples_intro": "Every pack has a free sample on itch.io, plus a free Shop Sim Kit demo for Windows and Linux that runs without Godot.",
+ "how_we_work": "We play every pack by hand before it ships. Our 3D kits are on itch.io now, with Unity 6, Fab, Roblox and Unreal versions on the way.",
+ "contact_heading": "Contact",
+ "contact_text": "Write to us with questions, licence requests or support issues.",
+ "privacy_line": "This site sets no cookies and uses no tracking or analytics.",
+ "email": "hello@rocostudios.co.uk",
+ "kits": [
+  {
+   "id": "shop-sim-kit",
+   "name": "Shop Sim Kit",
+   "text": "Get 111 convenience store and gas station props plus 15 tiling textures in a low-poly, flat-colour style. The till rings up sales alongside a barcode scanner, fridges, trolleys and a fuel pump that fills a can. Restocking already works: carry a case to a shelf and it tops up the facing.",
+   "url": "https://roco-studios.itch.io/shop-sim-kit",
+   "img": "shop-sim",
+   "w": 800,
+   "h": 450,
+   "alt": "Shop Sim Kit props: checkout counter with till and receipt printer, fridges, stocked shelves, a fuel pump, a trolley and a basket",
+   "formats": "On itch.io: Godot 4 scenes, plus every model as FBX and GLB.",
+   "soon": [
+    "Unity Asset Store",
+    "Fab"
+   ]
+  },
+  {
+   "id": "retro-controls",
+   "name": "Retro Sci-Fi Switches and Controls",
+   "text": "Build consoles and control panels with 51 retro sci-fi pieces in a low-poly, flat-colour style. The pack includes toggles, guarded toggles, knife switches, hand wheels, a joystick, needle meters and a lit keypad with sounds and colliders. Connect batteries, bulbs, a relay and a buzzer with jumper leads on the circuit bench, or try the free sample.",
+   "url": "https://roco-studios.itch.io/retro-scifi-controls",
+   "img": "retro-controls",
+   "w": 800,
+   "h": 533,
+   "alt": "Retro control panel pieces on a wall: lamps, meters, knife switch, hand wheel and rotary switch; on the desk a joystick, a lever and a lit bulb wired to a battery and meter",
+   "formats": "On itch.io: Godot 4 scenes, plus every model as FBX and GLB.",
+   "soon": [
+    "Unity Asset Store",
+    "Fab"
+   ]
+  }
+ ],
+ "icon_packs": [
+  {
+   "id": "farming",
+   "name": "Farming Crop Growth Stages",
+   "prefix": "farm",
+   "text": "Our best seller includes 24 icons for six crops at four stages: seed packet, sprout, seedling and ripe. It covers carrot, wheat, tomato, pumpkin, corn and strawberry, and you can try 4 tomato icons in the free sample.",
+   "url": "https://roco-studios.itch.io/farming-crop-growth-icons"
+  },
+  {
+   "id": "halloween",
+   "name": "Halloween Mini Icons",
+   "prefix": "hw",
+   "text": "Fill your inventory with 27 seasonal icons: pumpkins, candles, witch hat, cauldron, potion vial, gravestone, bat, black cat and sweets. Download the free sample to try 6 icons in your game first.",
+   "url": "https://roco-studios.itch.io/halloween-mini-icons"
+  }
+ ],
+ "samples": [
+  {
+   "name": "Shop Sim Kit free sample",
+   "url": "https://roco-studios.itch.io/shop-sim-kit-sampler",
+   "what": "5 props: a shelf and the product cases that restock it."
+  },
+  {
+   "name": "Free Control Kit with 4 retro controls",
+   "url": "https://roco-studios.itch.io/retro-scifi-controls-sampler",
+   "what": "The behaviour scripts, a demo and 4 of the panel controls."
+  },
+  {
+   "name": "Farm Tomato Growth Sampler",
+   "url": "https://roco-studios.itch.io/farm-tomato-sampler",
+   "what": "The 4 tomato icons, seed packet to ripe."
+  },
+  {
+   "name": "Halloween Sampler",
+   "url": "https://roco-studios.itch.io/halloween-sampler",
+   "what": "6 of the Halloween icons."
+  },
+  {
+   "name": "Shop Sim Kit demo",
+   "url": "https://roco-studios.itch.io/shop-sim-kit",
+   "what": "Walk round the whole store on Windows or Linux, no Godot needed. Download it from the Shop Sim Kit page."
+  }
+ ]
+}
