@@ -23,14 +23,19 @@ def grid(prefix, items, cls):
     return f'<ul class="icons {cls}">{cells}</ul>'
 
 
+def edition(d):
+    where = f'<a href="{d["url"]}">{e(d["store"])}</a>' if d.get("url") else f'{e(d["store"])}, coming soon'
+    return f"<li><strong>{e(d['engine'])}:</strong> {where}</li>"
+
+
 def kit(k):
-    stores = " ".join(f'<span class="soon">{e(s)}: coming soon.</span>' for s in k["soon"])
+    editions = "".join(edition(d) for d in k["editions"])
     return f"""<article class="kit" id="{k['id']}">
 <picture><img src="img/{k['img']}-800.webp" srcset="img/{k['img']}-800.webp 800w, img/{k['img']}-1600.webp 1600w"
  sizes="(min-width: 960px) 560px, 100vw" width="{k['w']}" height="{k['h']}" alt="{e(k['alt'])}" loading="lazy"></picture>
 <div class="kit-text"><h3>{e(k['name'])}</h3>{paras(k['text'])}
-<p class="buy"><a class="button" href="{k['url']}">{e(k['name'])} on itch.io</a></p>
-<p class="small">{e(k['formats'])} {stores}</p></div></article>"""
+<p class="buy"><a class="button" href="{k['url']}">Get it for Godot 4 on itch.io</a></p>
+<ul class="editions small">{editions}</ul></div></article>"""
 
 
 def icon_pack(p):

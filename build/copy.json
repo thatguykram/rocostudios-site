@@ -4,12 +4,12 @@
  "meta_description": "We make working 3D prop kits with behaviour, sounds and colliders, plus cartoon icon packs. Try free samples and our store demo on itch.io.",
  "hero_intro": "Our 3D prop kits arrive with behaviour, sounds and colliders set up, so you skip wiring tills, fridges and switches yourself. We also make cartoon inventory icon packs for farming and seasonal games, with Godot, Unity and RPG Maker files included.",
  "kits_heading": "Working 3D prop kits",
- "kits_intro": "Every prop arrives as a Godot 4 scene with its behaviour, sounds and collider set up, plus FBX and GLB for any engine.",
+ "kits_intro": "Each kit comes made for your engine. The Godot 4, Unity and Roblox editions have every prop's behaviour, sounds and colliders set up; Fab also has the models as FBX and GLB for Unreal and Blender.",
  "icons_heading": "Cartoon inventory icon packs",
  "icons_intro": "Both packs give you cartoon-painted, transparent PNGs at 256, 64 and 32 px alongside an atlas sheet with a JSON index. Each also includes a Godot 4 demo with an inventory grid, RPG Maker MV/MZ icon sheets and a Unity sprite package.",
  "samples_heading": "Free samples",
  "samples_intro": "Every pack has a free sample on itch.io, plus a free Shop Sim Kit demo for Windows and Linux that runs without Godot.",
- "how_we_work": "We play every pack by hand before it ships. Our 3D kits are on itch.io now, with Unity 6, Fab, Roblox and Unreal versions on the way.",
+ "how_we_work": "We play every pack by hand before it ships. Our 3D kits are on itch.io for Godot now, with the Unity, Unreal and Roblox editions on the way.",
  "contact_heading": "Contact",
  "contact_text": "Write to us with questions, licence requests or support issues.",
  "privacy_line": "This site sets no cookies and uses no tracking or analytics.",
@@ -24,10 +24,24 @@
    "w": 800,
    "h": 450,
    "alt": "Shop Sim Kit props: checkout counter with till and receipt printer, fridges, stocked shelves, a fuel pump, a trolley and a basket",
-   "formats": "On itch.io: Godot 4 scenes, plus every model as FBX and GLB.",
-   "soon": [
-    "Unity Asset Store",
-    "Fab"
+   "editions": [
+    {
+     "engine": "Godot 4",
+     "store": "itch.io",
+     "url": "https://roco-studios.itch.io/shop-sim-kit"
+    },
+    {
+     "engine": "Unity 6",
+     "store": "Unity Asset Store"
+    },
+    {
+     "engine": "Unreal Engine and Blender (FBX, GLB)",
+     "store": "Fab"
+    },
+    {
+     "engine": "Roblox",
+     "store": "Creator Store"
+    }
    ]
   },
   {
@@ -39,10 +53,24 @@
    "w": 800,
    "h": 533,
    "alt": "Retro control panel pieces on a wall: lamps, meters, knife switch, hand wheel and rotary switch; on the desk a joystick, a lever and a lit bulb wired to a battery and meter",
-   "formats": "On itch.io: Godot 4 scenes, plus every model as FBX and GLB.",
-   "soon": [
-    "Unity Asset Store",
-    "Fab"
+   "editions": [
+    {
+     "engine": "Godot 4",
+     "store": "itch.io",
+     "url": "https://roco-studios.itch.io/retro-scifi-controls"
+    },
+    {
+     "engine": "Unity 6",
+     "store": "Unity Asset Store"
+    },
+    {
+     "engine": "Unreal Engine and Blender (FBX, GLB)",
+     "store": "Fab"
+    },
+    {
+     "engine": "Roblox",
+     "store": "Creator Store"
+    }
    ]
   }
  ],

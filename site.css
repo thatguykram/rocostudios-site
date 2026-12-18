@@ -89,3 +89,5 @@ footer p { margin: 0 0 .4em; }
   .hero { padding: 40px 0 32px; }
   .icons { gap: 4px; padding: 12px; }
 }
+.editions { list-style: none; padding: 0; margin: 0; }
+.editions li { margin: 4px 0; }
